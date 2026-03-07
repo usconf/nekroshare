@@ -1,6 +1,6 @@
 <?php
 
-$password_salt = "GENERATE_YOUR_OWN_STRING";
+$site_title = "ADC NecroShare";
 $storage_dir = "files/";
 
 $mysql_hostname = "localhost";
